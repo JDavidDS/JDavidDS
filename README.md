@@ -20,16 +20,3 @@ This public profile is new. I will add repositories here as I publish them.
 ## Contact
 
 - Company: [Not So Boring Ventures](https://notsoboringventures.com)
-
-
-
-
-
-
-
-
-
-
-
-
-
