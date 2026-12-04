@@ -1,16 +1,35 @@
-## Hi there 👋
+# Juan David Díaz Sarmiento
 
-<!--
-**JDavidDS/JDavidDS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder and developer. Data scientist and AI student building AI agents and automations for education, marketing, and data.
 
-Here are some ideas to get you started:
+## Currently building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **BibliaTok**: a TikTok and Instagram Reels-style app with Bible content. Work in progress. The repository is private for now.
+- **A company for content creators, influencers, and the agencies that help build personal brands**: planning, research, understanding a niche, spotting trends, publishing across platforms, and editing content.
+- **San Jerónimo**: an ETDH (Educación para el Trabajo y el Desarrollo Humano), planned to open in February 2027.
+
+## Exploring
+
+- **Official government data APIs**: a company that sells access to official government data through APIs.
+- **Marketing automation platform**: an AI platform with workflows that lets marketing agencies and companies automate marketing processes and campaigns.
+
+## Open source
+
+This public profile is new. I will add repositories here as I publish them.
+
+## Contact
+
+- Company: [Not So Boring Ventures](https://notsoboringventures.com)
+
+
+
+
+
+
+
+
+
+
+
+
+
